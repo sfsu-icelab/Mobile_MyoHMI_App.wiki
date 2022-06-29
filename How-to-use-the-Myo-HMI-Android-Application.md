@@ -1,0 +1,98 @@
+The Myo HMI Android application serves as a mobile platform that uses pattern recognition and machine learning to recognize hand gestures. The application must first be trained to recognize gestures. This page will tell you how to install the Myo-HMI-Android application to your device, as well as train the application to predict your gestures.
+
+## Table of Contents  
+[Prerequisites](#Prerequisites)  
+[Uploading to your Android device](#uploading-to-your-android-device)  
+[Connecting to the Myo Armband](#connecting-to-the-myo-armband)  
+[Using the Application](#using-the-application)  
+* [EMG Tab](#emg-tab)  
+* [Features Tab](#features-tab)  
+* [Classification Tab](#classification-tab) 
+
+[Reset and Validation Testing  ](#reset-and-validation-testing)
+
+## Prerequisites
+You do not need to be an Android developer, or even know Java, to get the app up and running on your device. You will, however, need the following:
+* An Android device running Android 5.1 (Lollipop) or greater with Bluetooth 4 (Bluetooth Low Energy)
+* A [Myo Armband](https://www.amazon.com/Gesture-Control-Armband-Presentations-White/dp/B00VHWBGQC)
+* [Android Studio](https://developer.android.com/studio/index.html) installed on your computer
+
+## Uploading to your Android device
+
+1. Make sure that your [Android device is in developer mode](https://developer.android.com/studio/debug/dev-options)
+
+2. [download this repository](https://github.com/alexanderadavid/Myo-HMI-Android/archive/master.zip) and unzip.
+
+    or, via the command line (you will need git):
+
+    `git clone https://github.com/alexanderadavid/Myo-HMI-Android`
+
+3. Open Android Studio. Then, click file>open and navigate to your unzipped MyoHMI_Android folder
+
+4. Once the project is open in Android Studio it will prompt you to "Install Missing SDK's" or "Setup SDK's". Click 'Install'.
+
+5. We need to manually install another SDK. Go Tools > SDK Manager > Check "Android 7.0 Nougat" API Level 24 > Click "Ok" to download the additional SDK.
+
+6. You will now be prompted to sync Gradle. If you are prompted to sync Gradle files, click "Sync Now". If you are not prompted, do it manually by File > "Sync Project with Gradle Files"
+
+7. You are now ready to upload to your device! Make sure your Android device is connected to your computer. Click the green play button at the top of Android Studio. Then, select your device under "Connected Devices" and click "OK".
+
+After a few moments, the app should be open on your device.
+
+## Connecting to the Myo Armband
+
+To connect the Myo Armband with your application, tap the <img src="https://image.flaticon.com/icons/png/128/61/61140.png" alt="" width="20" height="20"> in the top right corner of the app: 
+
+Then tap "Connect to Myo"
+
+<p align="center">
+  <img src="https://i.imgur.com/hngjrBb.png" width = "340">
+</p>
+
+On the next screen, click "Scan". Make sure that your armband is awake by waving it around. After a few seconds your armband should show up under "Devices Detected", tap it.
+
+<p align="center">
+  <img src="https://i.imgur.com/qby0lj2.png" width = "340">
+</p>
+
+You will be taken back to the "EMG" tab. Wait until the text in the middle of the screen says "Myo Connected".
+
+## Using the Application
+
+Now its time to train the app to recognize your hand gestures.
+
+### EMG Tab
+
+First, start the data stream by tapping the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
+
+<p align="center">
+  <img src="https://i.imgur.com/iLOxeWy.gif" width = "340">
+</p>
+
+You can visualize the raw data stream from each of the 8 sensors on the armband by tapping the different colored rectangles. You can also vibrate the armband by tapping the icon in the bottom right.
+
+### Features Tab
+
+Next, go to the "Features" tab. You can select which time domain features you would like to extract from the raw signal, to be sent to train the machine learning model. You can also select which of the Myo's IMU sensors you would like to use.
+
+<p align="center">
+  <img src="https://i.imgur.com/YQ8qnJb.gif" width = "340">
+</p>
+
+### Classification Tab
+
+The last tab, the Classification Tab, is used to select the machine learning algorithm and gestures to be trained. If you want to add a gesture, type it in the "Add Gesture" box then hit the '+'. You can delete any selected gestures by tapping the trash icon. When you have selected all of the gestures you would like to train, hit the "Train" button. The app will count down then prompt you to hold each gesture.
+
+<p align="center">
+  <img src="https://i.imgur.com/O445DaW.gif" width = "340">
+</p>
+
+After the training phase, you will see a gesture output. You've just trained the app to recognize your hand gestures!!!
+
+## Reset and Validation Testing
+
+After training is complete you can tap the back arrow next to "Live" to reset. You can also help out the developer by running a cross validation test. To do this tap the cloud upload button, you will go through the training phase again. After this second training phase, hit "Cloud" to upload your testing data to the servers.
+
+<p align="center">
+  <img src="https://i.imgur.com/n5Ly9HC.png" width = "340">
+</p>
