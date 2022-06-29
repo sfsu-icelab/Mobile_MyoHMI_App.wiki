@@ -3,7 +3,7 @@ The Myo HMI Android application serves as a mobile platform that uses pattern re
 ## Table of Contents  
 [Prerequisites](#Prerequisites)  
 [Uploading to your Android device](#uploading-to-your-android-device)  
-[Connecting to the Myo Armband](#connecting-to-the-myo-armband)  
+[Connecting to the Myo Device](#connecting-to-the-myo-device)  
 [Using the Application](#using-the-application)  
 * [EMG Tab](#emg-tab)  
 * [Features Tab](#features-tab)  
@@ -39,9 +39,9 @@ You do not need to be an Android developer, or even know Java, to get the app up
 
 After a few moments, the app should be open on your device.
 
-## Connecting to the Myo Armband
+## Connecting to the Myo Device
 
-To connect the Myo Armband with your application, tap the <img src="https://image.flaticon.com/icons/png/128/61/61140.png" alt="" width="20" height="20"> in the top right corner of the app: 
+To connect the Myo Device with your application, tap the <img src="https://image.flaticon.com/icons/png/128/61/61140.png" alt="" width="20" height="20"> in the top right corner of the app: 
 
 Then tap "Connect to Myo"
 
@@ -49,19 +49,29 @@ Then tap "Connect to Myo"
   <img src="https://i.imgur.com/hngjrBb.png" width = "340">
 </p>
 
-On the next screen, click "Scan". Make sure that your armband is awake by waving it around. After a few seconds your armband should show up under "Devices Detected", tap it.
+On the next screen, click "Scan". If using the Myo Armband, make sure that it is awake by waving it around. You must also enter the number of EMG channels that you are using. After a few seconds your device should show up under "Devices Detected", tap it.
 
 <p align="center">
-  <img src="https://i.imgur.com/qby0lj2.png" width = "340">
+  <img width="250" alt="image" src="https://user-images.githubusercontent.com/52586334/176348453-17883445-1e5f-4a37-9756-c837dade13ed.png">
 </p>
 
-You will be taken back to the "EMG" tab. Wait until the text in the middle of the screen says "Myo Connected".
+You will be taken back to the "EMG" tab.
 
 ## Using the Application
 
 Now its time to train the app to recognize your hand gestures.
 
 ### EMG Tab
+
+First, start the data stream by tapping the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
+
+<p align="center">
+  <img src="https://i.imgur.com/iLOxeWy.gif" width = "340">
+</p>
+
+You can visualize the raw data stream from each of the 8 sensors on the armband by tapping the different colored rectangles. You can also vibrate the armband by tapping the icon in the bottom right.
+
+### EMG Armband Tab
 
 First, start the data stream by tapping the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
 
