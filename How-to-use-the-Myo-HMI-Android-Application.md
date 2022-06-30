@@ -63,23 +63,23 @@ Now its time to train the app to recognize your hand gestures.
 
 ### EMG Tab
 
-First, start the data stream by tapping the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
+The EMG tab can be used to display the raw data coming in from the connected EMG device. You can also change which channels are being displayed using the drop-down menu next to the plotter. If you wish to pause the stream, you can tap the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
 
 <p align="center">
-  <img src="https://i.imgur.com/iLOxeWy.gif" width = "340">
+  <img src="https://user-images.githubusercontent.com/52586334/176569559-3e5739f0-244a-4c7d-8298-cc289f4e7acd.gif" width = "340">
 </p>
 
-You can visualize the raw data stream from each of the 8 sensors on the armband by tapping the different colored rectangles. You can also vibrate the armband by tapping the icon in the bottom right.
+Up to 4 EMG data streams can be viewed simultaneously.
 
 ### EMG Armband Tab
 
-First, start the data stream by tapping the <img src="https://i.imgur.com/UHXL1vi.png" alt="" width="40" height="30"> in the bottom right corner.
+If you are using a Myo Armband, the "EMG Armband" tab may provide a better experience than the generic EMG tab. You can visualize the raw data stream from each of the 8 sensors on the armband by tapping the different colored rectangles.
 
 <p align="center">
   <img src="https://i.imgur.com/iLOxeWy.gif" width = "340">
 </p>
 
-You can visualize the raw data stream from each of the 8 sensors on the armband by tapping the different colored rectangles. You can also vibrate the armband by tapping the icon in the bottom right.
+You can also vibrate the armband by tapping the icon in the bottom right.
 
 ### Features Tab
 
