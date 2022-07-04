@@ -14,7 +14,7 @@ The Myo HMI Android application serves as a mobile platform that uses pattern re
 ## Prerequisites
 You do not need to be an Android developer, or even know Java, to get the app up and running on your device. You will, however, need the following:
 * An Android device running Android 5.1 (Lollipop) or greater with Bluetooth 4 (Bluetooth Low Energy)
-* A [Myo Armband](https://www.amazon.com/Gesture-Control-Armband-Presentations-White/dp/B00VHWBGQC)
+* A [Myo Armband](https://www.amazon.com/Gesture-Control-Armband-Presentations-White/dp/B00VHWBGQC) OR Microcontroller + EMG Device
 * [Android Studio](https://developer.android.com/studio/index.html) installed on your computer
 
 ## Uploading to your Android device
