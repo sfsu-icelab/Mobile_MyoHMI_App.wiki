@@ -31,3 +31,9 @@ The maximum number of sensors that can be read by the microcontroller depends on
 1. Open the Arduino Code [MyoRead.ino](https://github.com/sfsu-icelab/Mobile_MyoHMI_App/blob/main/MyoRead.ino) in the Arduino IDE
 
 2. Click Sketch > Upload
+
+3. The attached code reads from 4 sensors. If more sensors are needed, add the following lines of code to lines 36 and 41, respectively:  
+`int8_t sensorValue[N-1] = analogRead(A[N-1])-500;`  
+&  
+`Serial.write(sensorValue[N-1]);`  
+for every Nth sensor needed.
