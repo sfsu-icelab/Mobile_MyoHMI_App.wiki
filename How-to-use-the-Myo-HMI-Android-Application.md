@@ -6,6 +6,7 @@ The Myo HMI Android application serves as a mobile platform that uses pattern re
 [Connecting to the Myo Device](#connecting-to-the-myo-device)  
 [Using the Application](#using-the-application)  
 * [EMG Tab](#emg-tab)  
+* [EMG Armband Tab](#emg-armband-tab)  
 * [Features Tab](#features-tab)  
 * [Classification Tab](#classification-tab) 
 
@@ -21,11 +22,11 @@ You do not need to be an Android developer, or even know Java, to get the app up
 
 1. Make sure that your [Android device is in developer mode](https://developer.android.com/studio/debug/dev-options)
 
-2. [download this repository](https://github.com/alexanderadavid/Myo-HMI-Android/archive/master.zip) and unzip.
+2. [download this repository](https://github.com/sfsu-icelab/Mobile_MyoHMI_App/archive/refs/heads/main.zip) and unzip.
 
     or, via the command line (you will need git):
 
-    `git clone https://github.com/alexanderadavid/Myo-HMI-Android`
+    `git clone https://github.com/sfsu-icelab/Mobile_MyoHMI_App.git`
 
 3. Open Android Studio. Then, click file>open and navigate to your unzipped MyoHMI_Android folder
 
