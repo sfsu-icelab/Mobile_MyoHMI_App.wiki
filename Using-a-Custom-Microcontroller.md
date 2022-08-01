@@ -1,9 +1,13 @@
 Although the Myo Armband can be used seamlessly with the MyoHMI Application, chances are that some users may not find the Armband suitable to their needs. Perhaps you find the Armband to be low-performing, expensive, or simply hard to find especially after it has been discontinued. This page will help users connect their own Myo device to the MyoHMI app, so that anyone can explore the benefits of MyoHMI.
 
 ## Table of Contents  
-[Prerequisites](#Prerequisites)  
+[Prerequisites](#Prerequisites)
+[The Myoware Sensor](#the-myoware-sensor)  
 [Hardware Configuration](#hardware-configuration)  
 [Uploading to an Arduino device](#uploading-to-an-arduino-device)  
+
+## The Myoware Sensor
+The Myoware Sensor is a low-cost, single-channel EMG device which can 
 
 ## Prerequisites
 You will need the following:
