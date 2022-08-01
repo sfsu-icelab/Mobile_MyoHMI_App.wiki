@@ -18,6 +18,8 @@ To make your own EMG device using an Arduino microcontroller, make the connectio
 * HM-10 VCC to Arduino 5V.
 * HM-10 GND to Arduino GND.
 
+<p align="center"><img width="523" alt="image" src="https://user-images.githubusercontent.com/52586334/182060072-3c4280b0-247a-452f-bf66-5feebc26853a.png"></p>
+
 Duplicate the following connections N times if using N Myoware Sensors:
 * Myoware Sensor '+' to Arduino 5V
 * Myoware Sensor '-' to Arduino GND
