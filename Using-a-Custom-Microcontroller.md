@@ -7,7 +7,7 @@ Although the Myo Armband can be used seamlessly with the MyoHMI Application, cha
 [Uploading to an Arduino device](#uploading-to-an-arduino-device)  
 
 ## The Myoware Sensor
-The Myoware Sensor is a low-cost, single-channel EMG device which can 
+The Myoware Sensor is a low-cost, single-channel device which can sample EMG signals using 
 
 ## Prerequisites
 You will need the following:
