@@ -13,8 +13,12 @@ You will need the following:
 * An IDE such as [Arduino](https://www.arduino.cc/en/software) installed on your computer.
 
 ## The Myoware Sensor
-The Myoware Sensor is a low-cost, single-channel EMG device which can be used to send user-collected EMG data to a microcontroller. The Myoware Sensor collects this data via 3 snap-on surface electrodes applied on the user's skin. The user can apply these electrodes by peeling of the paper backing to reveal the adhesive surface. The two electrodes mounted directly on the sensor should be applied to the target muscle group. Meanwhile, the third electrode connected by wire should be placed on tissue away from the target muscle.
+The Myoware Sensor is a low-cost, single-channel EMG device which can be used to send user-collected EMG data to a microcontroller.
 <p align="center"><img width="400" alt="image" src="https://user-images.githubusercontent.com/52586334/183132187-1b16da90-bb1c-4b59-9f09-c239e1c558c4.jpg"><img width="400" alt="image" src="https://user-images.githubusercontent.com/52586334/183132272-461c1d07-9ee0-4c74-9558-9c456cb6f778.png"></p>
+
+The Myoware Sensor collects this data via 3 snap-on surface electrodes applied on the user's skin. The user can apply these electrodes by peeling of the paper backing to reveal the adhesive surface. The two electrodes mounted directly on the sensor should be applied to the target muscle group. Meanwhile, the third electrode connected by wire should be placed on tissue away from the target muscle. Make sure that the skin is free of hair, dirt, etc. before applying the electrodes.
+
+<img width="925" alt="image" src="https://user-images.githubusercontent.com/52586334/183220978-0f2d6b0b-d999-4824-a181-9f2fc24c9565.png">
 
 ## Hardware Configuration
 To make your own EMG device using an Arduino microcontroller, make the connections listed below:
