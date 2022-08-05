@@ -1,19 +1,20 @@
 Although the Myo Armband can be used seamlessly with the MyoHMI Application, chances are that some users may not find the Armband suitable to their needs. Perhaps you find the Armband to be low-performing, expensive, or simply hard to find especially after it has been discontinued. This page will help users connect their own Myo device to the MyoHMI app, so that anyone can explore the benefits of MyoHMI.
 
 ## Table of Contents  
-[Prerequisites](#Prerequisites)
+[Prerequisites](#Prerequisites)  
 [The Myoware Sensor](#the-myoware-sensor)  
 [Hardware Configuration](#hardware-configuration)  
 [Uploading to an Arduino device](#uploading-to-an-arduino-device)  
-
-## The Myoware Sensor
-The Myoware Sensor is a low-cost, single-channel device which can sample EMG signals using 
 
 ## Prerequisites
 You will need the following:
 * A microcontroller with an Analog-to-Digital Converter. Most microcontrollers such as the [Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3) should have this.
 * If your microcontroller does not have it built-in already, a Bluetooth-Low-Energy (BLE) module such as the [HM-10](https://www.amazon.com/DSD-TECH-Bluetooth-iBeacon-Arduino/dp/B06WGZB2N4).
 * An IDE such as [Arduino](https://www.arduino.cc/en/software) installed on your computer.
+
+## The Myoware Sensor
+The Myoware Sensor is a low-cost, single-channel EMG device which can be used to send user-collected EMG data to a microcontroller. The Myoware Sensor collects this data via 3 snap-on surface electrodes applied on the user's skin. The user can apply these electrodes by peeling of the paper backing to reveal the adhesive surface. The two electrodes mounted directly on the sensor should be applied to the target muscle group. Meanwhile, the third electrode connected by wire should be placed on tissue away from the target muscle.
+<p align="center"><img width="523" alt="image" src="https://user-images.githubusercontent.com/52586334/183132187-1b16da90-bb1c-4b59-9f09-c239e1c558c4.jpg"><img width="523" alt="image" src="https://user-images.githubusercontent.com/52586334/183132272-461c1d07-9ee0-4c74-9558-9c456cb6f778.png"></p>
 
 ## Hardware Configuration
 To make your own EMG device using an Arduino microcontroller, make the connections listed below:
